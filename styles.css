@@ -1,0 +1,53 @@
+/* CryptoSmit - simple dark themed static site stylesheet */
+:root{
+  --bg:#070707;
+  --panel:#0f1112;
+  --green:#00FF7F;
+  --gold:#FFD700;
+  --muted:#bfc3c5;
+  --maxw:1100px;
+  --radius:12px;
+  --font-sans: "Poppins", "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:var(--font-sans);background:var(--bg);color:#fff}
+.container{max-width:var(--maxw);margin:0 auto;padding:24px}
+.header{display:flex;align-items:center;gap:18px;padding:18px 0}
+.logo{width:72px;height:72px;border-radius:16px;background:linear-gradient(135deg,var(--green),#06d87e);display:flex;align-items:center;justify-content:center;font-weight:700;color:#041;box-shadow:0 6px 18px rgba(0,255,127,0.06)}
+.site-title{font-size:20px;font-weight:700}
+.tagline{color:var(--muted);font-size:14px}
+
+.hero{display:flex;align-items:center;justify-content:space-between;padding:36px 0;gap:24px}
+.hero-left{flex:1}
+.h-title{font-size:40px;line-height:1.02;margin:0 0 12px}
+.h-sub{color:var(--muted);margin:0 0 18px;font-size:17px}
+.cta-row{display:flex;gap:12px}
+.btn{padding:12px 18px;border-radius:10px;font-weight:700;border:none;cursor:pointer}
+.btn-primary{background:linear-gradient(90deg,var(--green),#00e26a);color:#001}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+.hero-right{width:380px;min-width:260px;background:linear-gradient(180deg, rgba(0,255,127,0.04), rgba(255,215,0,0.02));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0}
+.card{background:var(--panel);padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.card h4{margin:0 0 8px;color:var(--gold)}
+.card p{margin:0;color:var(--muted);font-size:14px}
+
+.posts{display:grid;grid-template-columns:1fr 340px;gap:16px;margin-top:28px}
+.main{background:transparent}
+.feature{background:linear-gradient(180deg, rgba(0,255,127,0.02), rgba(0,0,0,0));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+
+.post-item{background:var(--panel);padding:14px;border-radius:10px;border-left:4px solid var(--green);margin-bottom:12px}
+.post-item h3{margin:0 0 8px}
+.post-item p{margin:0;color:var(--muted)}
+
+.sidebar{position:relative}
+.subscribe{background:linear-gradient(90deg,var(--green),#06d87e);padding:14px;border-radius:10px;color:#001;font-weight:700}
+.socials{display:flex;gap:8px;margin-top:12px}
+.s-link{background:rgba(255,255,255,0.03);padding:10px;border-radius:8px;color:var(--muted);text-decoration:none;font-weight:700}
+
+.footer{margin-top:36px;padding:20px 0;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted);font-size:14px;text-align:center}
+
+/* responsive */
+@media(max-width:900px){.hero{flex-direction:column}.hero-right{width:100%}.posts{grid-template-columns:1fr}.logo{width:56px;height:56px}}
